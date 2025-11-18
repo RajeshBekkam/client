@@ -1,7 +1,7 @@
 import "./App.css";
 
 function App() {
-  return <p>Hello</p>;
+  return <p className="font-bold p-4">Hello</p>;
 }
 
 export default App;
