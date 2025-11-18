@@ -8,7 +8,7 @@ type FormData = {
 };
 
 const ChatBot = () => {
-  const { register, handleSubmit, reset } = useForm<FormData>();
+  const { register, handleSubmit, reset, formState } = useForm<FormData>();
 
   const onSubmit = (data: FormData) => {
     console.log(data);
@@ -34,7 +34,7 @@ const ChatBot = () => {
         placeholder="Ask anything"
         maxLength={1000}
       />
-      <Button className="rounded-full w-9 h-9">
+      <Button disabled={!formState.isValid} className="rounded-full w-9 h-9">
         <FaArrowUp />
       </Button>
     </form>
