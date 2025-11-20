@@ -1,0 +1,8 @@
+a {
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: #0047bb;
+}
